@@ -223,6 +223,10 @@ Install_PHP_56()
         patch -p1 < ${SRC_DIR}/patch/php-5.6.x-OpenSSL-1.1.1.patch
     fi
     patch -p1 < ${SRC_DIR}/patch/php-5.6-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php5.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php5.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php5.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php5.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -281,6 +285,10 @@ Install_PHP_70()
     Download "${PHP70_URL}"
     Tar_Cd ${PHP70_Ver}.tar.xz ${PHP70_Ver}
     patch -p1 < ${SRC_DIR}/patch/php-7.0-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php70-72.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -324,6 +332,10 @@ Install_PHP_71()
     PHP_ICU_Patch
     PHP_OpenSSL3_Patch
     patch -p1 < ${SRC_DIR}/patch/php-7.1-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php70-72.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -370,6 +382,10 @@ Install_PHP_72()
     PHP_ICU_Patch
     PHP_OpenSSL3_Patch
     patch -p1 < ${SRC_DIR}/patch/php-7.2-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php70-72.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -414,6 +430,10 @@ Install_PHP_73()
     Tar_Cd ${PHP73_Ver}.tar.xz ${PHP73_Ver}
     PHP_ICU_Patch
     patch -p1 < ${SRC_DIR}/patch/php-7.3-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -462,6 +482,10 @@ Install_PHP_74()
     PHP_OpenSSL3_Patch
     Debian13_PHP7_Patch
     patch -p1 < ${SRC_DIR}/patch/php-7.4-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -506,6 +530,10 @@ Install_PHP_80()
     Tar_Cd ${PHP80_Ver}.tar.xz ${PHP80_Ver}
     PHP_OpenSSL3_Patch
     patch -p1 < ${SRC_DIR}/patch/php-8.0-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
@@ -550,6 +578,10 @@ Install_PHP_81()
     Download "${PHP81_URL}"
     Tar_Cd ${PHP81_Ver}.tar.xz ${PHP81_Ver}
     patch -p1 < ${SRC_DIR}/patch/php-8.1-php2shell.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-126714-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-128064-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129289-php7-8.patch
+    patch -p1 < ${SRC_DIR}/patch/cve-2026-129496-php7-8.patch
     ./configure --prefix=/usr/local/php \
     --with-config-file-path=/usr/local/php/etc \
     --with-config-file-scan-dir=/usr/local/php/conf.d \
